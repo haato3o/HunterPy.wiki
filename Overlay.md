@@ -1,6 +1,13 @@
 # Overlay
 The overlay can display the monster health, harvest box information and mantle cooldowns and timer (only the ones you have equipped). You can enable/disable the whole overlay by checking/unchecking the "Enable in-game overlay", it will affect ALL widgets in the overlay. If you just don't want a specific widget then you can just disable it in the `config.json`.
 
+# Overlay Widgets
+## Monsters health
+![monsters health widget](https://i.imgur.com/CzTXH2x.png)
+
+## Harvest Box
+![harvest box widget](https://i.imgur.com/i97bG5J.png)
+
 # Disabling widgets and changing it's positions
 Open the `config.json` inside HunterPy root folder and search for the widget key. You can do it while HunterPy is running and the widgets will be changed dynamically.
 
