@@ -8,6 +8,8 @@ The overlay can display the monster health, harvest box information and mantle c
 ## Harvest Box
 ![harvest box widget](https://i.imgur.com/i97bG5J.png)
 
+## Mantles cooldown/time until expire
+![mantle cooldown and time left](https://i.imgur.com/wrDx8cu.png)
 # Disabling widgets and changing it's positions
 Open the `config.json` inside HunterPy root folder and search for the widget key. You can do it while HunterPy is running and the widgets will be changed dynamically.
 
@@ -53,6 +55,7 @@ There are two mantles widgets, one for the equipped on the slot 1 and the other 
 
 ### Secondary Mantle
 ```js
+[...]
 "SecondaryMantle": {
             "Enabled": true, // change this to false to disable secondary mantle widget
             "Position": [
@@ -60,6 +63,7 @@ There are two mantles widgets, one for the equipped on the slot 1 and the other 
                 540 // this is the Y position in pixels
             ]
         }
+[...]
 ```
 
 # Soon(tm)
