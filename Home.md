@@ -4,6 +4,7 @@ HunterPy is an application that reads game memory getting useful data to display
 
 ## Wiki
 ### [Console](https://github.com/Haato3o/HunterPy/wiki/Console)
+### [Auto-update](https://github.com/Haato3o/HunterPy/wiki/Auto-update)
 ### [Discord rich presence](https://github.com/Haato3o/HunterPy/wiki/Discord-rich-presence)
 ### [Overlay](https://github.com/Haato3o/HunterPy/wiki/Overlay)
 + [Changing overlay widgets position or disabling them](https://github.com/Haato3o/HunterPy/wiki/Overlay#disabling-widgets-and-changing-its-positions)
