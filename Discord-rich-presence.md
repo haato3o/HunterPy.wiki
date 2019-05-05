@@ -7,5 +7,4 @@ The discord presence shows which zone the player is (zone image and zone name wh
 You can disable it by unchecking the "Enable Discord presence" in the console ui.
 
 ## To be added soon
-+ Show player weapon in the small icon;
 + Add better zone images
